@@ -7,9 +7,9 @@
             * [x] `WPINC`/default-constants.php
             * [x] `WPINC`/plugin.php
                 * [x] `__DIR__`/class-wp-hook.php (WPINC/plugin.php)
-            * ~ [x] `WPINC`/version.php~
+            * [x] ~`WPINC`/version.php~
             * [ ] ?wp-content/advanced-cache.php
-            * ~ [x] `WPINC`/compat.php~
+            * [x] ~`WPINC`/compat.php~
             * [ ] `WPINC`/class-wp-list-util.php
             * [ ] `WPINC`/functions.php
             * [ ] `WPINC`/class-wp-matchesmapregex.php
