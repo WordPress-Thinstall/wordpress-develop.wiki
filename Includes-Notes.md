@@ -1,7 +1,7 @@
  * index.php
    * wp-blog-header.php
      * wp-load.php
-       * wp-config.php (if this doesn't exist continue without)
+       * wp-config.php (if this doesn't exist continue without) 
          * wp-settings.php
            * WPINC/load.php
            * WPINC/default-constants.php
