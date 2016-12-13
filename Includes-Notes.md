@@ -133,8 +133,8 @@
             * `WPINC`/pluggable.php
             * `WPINC`/pluggable-deprecated.php
             * `WP_LANG_DIR`/$locale.php
-            * ?STYLESHEETPATH/functions.php
-            * ?TEMPLATEPATH/functions.php
+            * ?`STYLESHEETPATH`/functions.php
+            * ?`TEMPLATEPATH`/functions.php
             * ?ms_site_check()
      * WPINC/template-loader.php
         * ?wp-trackback.php
