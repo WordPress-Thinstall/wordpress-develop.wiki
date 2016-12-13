@@ -6,9 +6,11 @@ All notes will be on Core 4.7, I've no plans to change that.
 
 ### Stats
 
-**Functions** (`function [a-zA-Z0-9_]+.* {`)
+**Functions** (`function [a-zA-Z0-9_]+.* {`)  
 6172
-**Classes** (`class [a-zA-Z0-9_]+.* {`)
+
+**Classes** (`class [a-zA-Z0-9_]+.* {`)  
 313
-**Interfaces** (`interface [a-zA-Z0-9_]+.* {`)
+
+**Interfaces** (`interface [a-zA-Z0-9_]+.* {`)  
 5
