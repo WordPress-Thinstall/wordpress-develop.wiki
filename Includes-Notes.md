@@ -10,7 +10,7 @@
             * [x] ~~`WPINC`/version.php~~
             * [ ] ?wp-content/advanced-cache.php
             * [x] ~~`WPINC`/compat.php~~
-            * [ ] `WPINC`/class-wp-list-util.php
+            * [x] `WPINC`/class-wp-list-util.php
             * [ ] `WPINC`/functions.php
             * [ ] `WPINC`/class-wp-matchesmapregex.php
             * [ ] `WPINC`/class-wp.php
