@@ -6,7 +6,7 @@
             * WPINC/load.php
             * WPINC/default-constants.php
             * WPINC/plugin.php
-                * __DIR__/class-wp-hook.php (WPINC/plugin.php)
+                * `__DIR__`/class-wp-hook.php (WPINC/plugin.php)
             * WPINC/version.php
             * ?wp-content/advanced-cache.php
             * WPINC/compat.php
