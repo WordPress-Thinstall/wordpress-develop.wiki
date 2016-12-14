@@ -23,3 +23,5 @@ interface TemplateLoaderInterface {
     function load_template( $_template_file, $require_once = true );
 }
 ```
+
+> **Notes** Would be easier if each template type was registered with a string identifier and a stronger-type; then the type of template could be `getTemplate(string $type) : string;` and the path resolution would be defered to each type of template (although it could use a shared constant).
