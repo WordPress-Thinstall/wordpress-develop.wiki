@@ -22,8 +22,8 @@
                 * [x] `WPINC`/pomo/entry.php
             * [x] ~~`WPINC`/class-phpass.php~~
             * [x] `WPINC`/default-filters.php
-            * [ ] ?`WPINC`/class-wp-site-query.php
-            * [ ] ?`WPINC`/class-wp-network-query.php
+            * [x] ?`WPINC`/class-wp-site-query.php
+            * [x] ?`WPINC`/class-wp-network-query.php
             * [ ] ?`WPINC`/ms-blogs.php
             * [ ] ?`WPINC`/ms-settings.php
             * [ ] `WPINC`/l10n.php
