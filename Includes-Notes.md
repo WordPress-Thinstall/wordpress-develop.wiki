@@ -40,8 +40,8 @@
             * [x] `WPINC`/capabilities.php
             * [x] `WPINC`/class-wp-roles.php
             * [x] `WPINC`/class-wp-role.php
-            * [ ] `WPINC`/class-wp-user.php
-            * [ ] `WPINC`/class-wp-query.php
+            * [x] `WPINC`/class-wp-user.php
+            * [x] `WPINC`/class-wp-query.php
             * [ ] `WPINC`/query.php
             * [ ] `WPINC`/date.php
             * [ ] `WPINC`/theme.php
