@@ -34,10 +34,10 @@
             * [x] `WPINC`/l10n.php
             * [x] `WPINC`/class-wp-locale.php
             * [x] `WPINC`/class-wp-locale-switcher.php
-            * [ ] `WPINC`/class-wp-walker.php
-            * [ ] `WPINC`/class-wp-ajax-response.php
-            * [ ] `WPINC`/formatting.php
-            * [ ] `WPINC`/capabilities.php
+            * [x] `WPINC`/class-wp-walker.php
+            * [x] `WPINC`/class-wp-ajax-response.php
+            * [x] `WPINC`/formatting.php
+            * [x] `WPINC`/capabilities.php
             * [ ] `WPINC`/class-wp-roles.php
             * [ ] `WPINC`/class-wp-role.php
             * [ ] `WPINC`/class-wp-user.php
