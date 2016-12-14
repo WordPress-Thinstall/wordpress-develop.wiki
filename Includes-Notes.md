@@ -47,13 +47,13 @@
             * [x] `WPINC`/theme.php
             * [x] `WPINC`/class-wp-theme.php
             * [x] `WPINC`/template.php
-            * [ ] `WPINC`/user.php
+            * [x] `WPINC`/user.php
             * [ ] `WPINC`/class-wp-user-query.php
             * [ ] `WPINC`/class-wp-session-tokens.php
             * [ ] `WPINC`/class-wp-user-meta-session-tokens.php
             * [ ] `WPINC`/meta.php
             * [ ] `WPINC`/class-wp-meta-query.php
-            * [ ] `WPINC`/class-wp-metadata-lazyloader.php
+            * [x] `WPINC`/class-wp-metadata-lazyloader.php
             * [ ] `WPINC`/general-template.php
             * [ ] `WPINC`/link-template.php
             * [ ] `WPINC`/author-template.php
