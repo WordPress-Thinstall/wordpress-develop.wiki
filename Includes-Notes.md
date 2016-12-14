@@ -42,7 +42,7 @@
             * [x] `WPINC`/class-wp-role.php
             * [x] `WPINC`/class-wp-user.php
             * [x] `WPINC`/class-wp-query.php
-            * [ ] `WPINC`/query.php
+            * [x] `WPINC`/query.php
             * [ ] `WPINC`/date.php
             * [ ] `WPINC`/theme.php
             * [ ] `WPINC`/class-wp-theme.php
