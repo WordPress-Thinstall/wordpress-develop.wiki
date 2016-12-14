@@ -1,7 +1,7 @@
 ```php
 interface CapabilitiesInterface {
     public function map_meta_cap( $cap, $user_id );
-    public function function current_user_can( $capability );
+    public function current_user_can( $capability );
     public function current_user_can_for_blog( $blog_id, $capability );
     public function author_can( $post, $capability );
     public function user_can( $user, $capability );
