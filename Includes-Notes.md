@@ -31,7 +31,7 @@
                 * [ ] `WPINC`/ms-load.php
                 * [ ] `WPINC`/ms-default-constants.php
                 * [ ] ~~?`WP_CONTENT_DIR`/sunrise.php~~
-            * [ ] `WPINC`/l10n.php
+            * [x] `WPINC`/l10n.php
             * [ ] `WPINC`/class-wp-locale.php
             * [ ] `WPINC`/class-wp-locale-switcher.php
             * [ ] `WPINC`/class-wp-walker.php
