@@ -1,3 +1,7 @@
+153 Functions in this file...
+
+#NeedsReFactoringPronto
+
 ```php
 interface WordPressGeneralFunctionsInterface {
     function mysql2date( $format, $date, $translate = true );
