@@ -11,7 +11,7 @@
             * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
             * [x] ~~`WPINC`/compat.php~~
             * [x] `WPINC`/class-wp-list-util.php
-            * [ ] `WPINC`/functions.php (defered for now to avoid :cry:)
+            * [x] `WPINC`/functions.php (defered for now to avoid :cry:)
                 * [x] `WPINC`/option.php
             * [x] `WPINC`/class-wp-matchesmapregex.php
             * [x] `WPINC`/class-wp.php
