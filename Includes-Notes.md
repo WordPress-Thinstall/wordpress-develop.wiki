@@ -14,7 +14,7 @@
             * [ ] `WPINC`/functions.php (defered for now to avoid :cry:)
                 * [x] `WPINC`/option.php
             * [x] `WPINC`/class-wp-matchesmapregex.php
-            * [ ] `WPINC`/class-wp.php
+            * [x] `WPINC`/class-wp.php
             * [ ] `WPINC`/class-wp-error.php
             * [ ] `WPINC`/pomo/mo.php
             * [ ] `WPINC`/class-phpass.php
