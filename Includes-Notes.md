@@ -20,7 +20,7 @@
                 * [x] `WPINC`/pomo/translations.php
                 * [x] `WPINC`/pomo/streams.php
                 * [x] `WPINC`/pomo/entry.php
-            * [ ] `WPINC`/class-phpass.php
+            * [x] ~~`WPINC`/class-phpass.php~~
             * [ ] `WPINC`/default-filters.php
             * [ ] ?`WPINC`/class-wp-site-query.php
             * [ ] ?`WPINC`/class-wp-network-query.php
