@@ -52,7 +52,7 @@ interface GetTextTranslationsInterface extends TranslationsInterface {
     function make_headers($translation);
 }
 
-interface MO extends GetTextTranslationsInterface {
+interface MOInterface extends GetTextTranslationsInterface {
     public function get_filename();
     function import_from_file($filename)
     function export_to_file($filename)
