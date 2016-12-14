@@ -21,7 +21,7 @@
                 * [x] `WPINC`/pomo/streams.php
                 * [x] `WPINC`/pomo/entry.php
             * [x] ~~`WPINC`/class-phpass.php~~
-            * [ ] `WPINC`/default-filters.php
+            * [x] `WPINC`/default-filters.php
             * [ ] ?`WPINC`/class-wp-site-query.php
             * [ ] ?`WPINC`/class-wp-network-query.php
             * [ ] ?`WPINC`/ms-blogs.php
