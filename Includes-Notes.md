@@ -24,7 +24,7 @@
             * [x] `WPINC`/default-filters.php
             * [x] ?`WPINC`/class-wp-site-query.php
             * [x] ?`WPINC`/class-wp-network-query.php
-            * [ ] ?`WPINC`/ms-blogs.php
+            * [x] ?`WPINC`/ms-blogs.php
             * [ ] ?`WPINC`/ms-settings.php
             * [ ] `WPINC`/l10n.php
             * [ ] `WPINC`/class-wp-locale.php
