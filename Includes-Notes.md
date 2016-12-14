@@ -43,8 +43,8 @@
             * [x] `WPINC`/class-wp-user.php
             * [x] `WPINC`/class-wp-query.php
             * [x] `WPINC`/query.php
-            * [ ] `WPINC`/date.php
-            * [ ] `WPINC`/theme.php
+            * [x] `WPINC`/date.php
+            * [x] `WPINC`/theme.php
             * [ ] `WPINC`/class-wp-theme.php
             * [ ] `WPINC`/template.php
             * [ ] `WPINC`/user.php
