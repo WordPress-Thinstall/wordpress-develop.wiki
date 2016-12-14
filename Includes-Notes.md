@@ -8,7 +8,7 @@
             * [x] `WPINC`/plugin.php
                 * [x] `__DIR__`/class-wp-hook.php (WPINC/plugin.php)
             * [x] ~~`WPINC`/version.php~~
-            * [ ] ?wp-content/advanced-cache.php
+            * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
             * [x] ~~`WPINC`/compat.php~~
             * [x] `WPINC`/class-wp-list-util.php
             * [ ] `WPINC`/functions.php (defered for now to avoid :cry:)
@@ -26,6 +26,11 @@
             * [x] ?`WPINC`/class-wp-network-query.php
             * [x] ?`WPINC`/ms-blogs.php
             * [ ] ?`WPINC`/ms-settings.php
+                * [ ] `WPINC`/class-wp-network.php
+                * [ ] `WPINC`/class-wp-site.php
+                * [ ] `WPINC`/ms-load.php
+                * [ ] `WPINC`/ms-default-constants.php
+                * [ ] ~~?`WP_CONTENT_DIR`/sunrise.php~~
             * [ ] `WPINC`/l10n.php
             * [ ] `WPINC`/class-wp-locale.php
             * [ ] `WPINC`/class-wp-locale-switcher.php
