@@ -12,7 +12,7 @@
             * [x] ~~`WPINC`/compat.php~~
             * [x] `WPINC`/class-wp-list-util.php
             * [ ] `WPINC`/functions.php
-                * [ ] `WPINC`/option.php
+                * [x] `WPINC`/option.php
             * [ ] `WPINC`/class-wp-matchesmapregex.php
             * [ ] `WPINC`/class-wp.php
             * [ ] `WPINC`/class-wp-error.php
