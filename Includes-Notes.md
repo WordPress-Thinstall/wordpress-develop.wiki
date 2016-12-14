@@ -38,8 +38,8 @@
             * [x] `WPINC`/class-wp-ajax-response.php
             * [x] `WPINC`/formatting.php
             * [x] `WPINC`/capabilities.php
-            * [ ] `WPINC`/class-wp-roles.php
-            * [ ] `WPINC`/class-wp-role.php
+            * [x] `WPINC`/class-wp-roles.php
+            * [x] `WPINC`/class-wp-role.php
             * [ ] `WPINC`/class-wp-user.php
             * [ ] `WPINC`/class-wp-query.php
             * [ ] `WPINC`/query.php
