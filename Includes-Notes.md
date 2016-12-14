@@ -15,7 +15,7 @@
                 * [x] `WPINC`/option.php
             * [x] `WPINC`/class-wp-matchesmapregex.php
             * [x] `WPINC`/class-wp.php
-            * [ ] `WPINC`/class-wp-error.php
+            * [x] `WPINC`/class-wp-error.php
             * [ ] `WPINC`/pomo/mo.php
             * [ ] `WPINC`/class-phpass.php
             * [ ] `WPINC`/default-filters.php
