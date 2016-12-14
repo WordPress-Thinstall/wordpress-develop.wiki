@@ -16,10 +16,10 @@
             * [x] `WPINC`/class-wp-matchesmapregex.php
             * [x] `WPINC`/class-wp.php
             * [x] `WPINC`/class-wp-error.php
-            * [ ] `WPINC`/pomo/mo.php
-                * [ ] `WPINC`/pomo/translations.php
-                * [ ] `WPINC`/pomo/streams.php
-                * [ ] `WPINC`/pomo/entry.php
+            * [x] `WPINC`/pomo/mo.php
+                * [x] `WPINC`/pomo/translations.php
+                * [x] `WPINC`/pomo/streams.php
+                * [x] `WPINC`/pomo/entry.php
             * [ ] `WPINC`/class-phpass.php
             * [ ] `WPINC`/default-filters.php
             * [ ] ?`WPINC`/class-wp-site-query.php
