@@ -13,7 +13,7 @@
             * [x] `WPINC`/class-wp-list-util.php
             * [ ] `WPINC`/functions.php (defered for now to avoid :cry:)
                 * [x] `WPINC`/option.php
-            * [ ] `WPINC`/class-wp-matchesmapregex.php
+            * [x] `WPINC`/class-wp-matchesmapregex.php
             * [ ] `WPINC`/class-wp.php
             * [ ] `WPINC`/class-wp-error.php
             * [ ] `WPINC`/pomo/mo.php
