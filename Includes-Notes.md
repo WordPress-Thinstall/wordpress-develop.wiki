@@ -45,11 +45,11 @@
             * [x] `WPINC`/query.php
             * [x] `WPINC`/date.php
             * [x] `WPINC`/theme.php
-            * [ ] `WPINC`/class-wp-theme.php
-            * [ ] `WPINC`/template.php
+            * [x] `WPINC`/class-wp-theme.php
+            * [x] `WPINC`/template.php
             * [ ] `WPINC`/user.php
             * [ ] `WPINC`/class-wp-user-query.php
-            * [ ] `WPINC`/class-wp-session-token.php
+            * [ ] `WPINC`/class-wp-session-tokens.php
             * [ ] `WPINC`/class-wp-user-meta-session-tokens.php
             * [ ] `WPINC`/meta.php
             * [ ] `WPINC`/class-wp-meta-query.php
