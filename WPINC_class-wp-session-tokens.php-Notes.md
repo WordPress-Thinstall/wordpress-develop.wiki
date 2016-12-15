@@ -1,3 +1,4 @@
+covers `WPINC/class-wp-session-tokens.php` and `WPINC/class-wp-user-meta-session-tokens.php`
 
 ```php
 interface SessionTokenFacadeInterface {
