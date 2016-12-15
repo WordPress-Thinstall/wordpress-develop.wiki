@@ -81,7 +81,7 @@
             * [x] `WPINC`/bookmark.php
             * [x] `WPINC`/bookmark-template.php
             * [ ] ~~`WPINC`/kses.php~~ External library
-            * [ ] `WPINC`/cron.php
+            * [x] `WPINC`/cron.php
             * [ ] `WPINC`/deprecated.php
             * [ ] `WPINC`/script-loader.php
             * [ ] `WPINC`/taxonomy.php
