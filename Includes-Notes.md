@@ -70,13 +70,13 @@
             * [x] `WPINC`/class-walker-category.php
             * [x] `WPINC`/class-walker-category-dropdown.php
             * [x] `WPINC`/category-template.php
-            * [ ] `WPINC`/comment.php
-            * [ ] `WPINC`/class-wp-comment.php
-            * [ ] `WPINC`/class-wp-comment-query.php
+            * [x] `WPINC`/comment.php
+            * [x] `WPINC`/class-wp-comment.php
+            * [x] `WPINC`/class-wp-comment-query.php
             * [x] `WPINC`/class-walker-comment.php
-            * [ ] `WPINC`/comment-template.php
-            * [ ] `WPINC`/rewrite.php
-            * [ ] `WPINC`/class-wp-rewrite.php
+            * [x] `WPINC`/comment-template.php
+            * [x] `WPINC`/rewrite.php
+            * [x] `WPINC`/class-wp-rewrite.php
             * [ ] `WPINC`/feed.php
             * [ ] `WPINC`/bookmark.php
             * [ ] `WPINC`/bookmark-template.php
