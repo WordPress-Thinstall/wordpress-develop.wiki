@@ -89,7 +89,7 @@
             * [ ] `WPINC`/class-wp-term.php
             * [ ] `WPINC`/class-wp-term-query.php
             * [ ] `WPINC`/class-wp-tax-query.php
-            * [ ] `WPINC`/update.php
+            * [x] `WPINC`/update.php
             * [ ] `WPINC`/canonical.php
             * [ ] `WPINC`/shortcodes.php
             * [ ] `WPINC`/embed.php
