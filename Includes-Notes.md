@@ -101,7 +101,7 @@
             * [x] `WPINC`/embed.php
             * [x] `WPINC`/class-wp-embed.php
             * [x] `WPINC`/class-oembed.php
-            * [ ] `WPINC`/class-wp-oembed-controller.php
+            * [x] `WPINC`/class-wp-oembed-controller.php
             * [ ] `WPINC`/media.php
             * [ ] `WPINC`/http.php
             * [ ] `WPINC`/class-http.php
