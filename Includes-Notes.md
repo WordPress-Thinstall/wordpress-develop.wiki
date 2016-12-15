@@ -100,7 +100,7 @@
             * [x] `WPINC`/shortcodes.php
             * [x] `WPINC`/embed.php
             * [x] `WPINC`/class-wp-embed.php
-            * [ ] `WPINC`/class-oembed.php
+            * [x] `WPINC`/class-oembed.php
             * [ ] `WPINC`/class-wp-oembed-controller.php
             * [ ] `WPINC`/media.php
             * [ ] `WPINC`/http.php
