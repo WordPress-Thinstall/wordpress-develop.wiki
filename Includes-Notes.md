@@ -51,8 +51,8 @@
             * [x] `WPINC`/class-wp-user-query.php
             * [x] `WPINC`/class-wp-session-tokens.php
             * [x] `WPINC`/class-wp-user-meta-session-tokens.php
-            * [ ] `WPINC`/meta.php
-            * [ ] `WPINC`/class-wp-meta-query.php
+            * [x] `WPINC`/meta.php
+            * [x] `WPINC`/class-wp-meta-query.php
             * [x] `WPINC`/class-wp-metadata-lazyloader.php
             * [ ] `WPINC`/general-template.php
             * [ ] `WPINC`/link-template.php
