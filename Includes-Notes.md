@@ -98,8 +98,8 @@
             * [x] `WPINC`/update.php
             * [x] `WPINC`/canonical.php
             * [x] `WPINC`/shortcodes.php
-            * [ ] `WPINC`/embed.php
-            * [ ] `WPINC`/class-wp-embed.php
+            * [x] `WPINC`/embed.php
+            * [x] `WPINC`/class-wp-embed.php
             * [ ] `WPINC`/class-oembed.php
             * [ ] `WPINC`/class-wp-oembed-controller.php
             * [ ] `WPINC`/media.php
