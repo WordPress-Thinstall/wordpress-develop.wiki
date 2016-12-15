@@ -1,3 +1,5 @@
+
+```php
 interface AppHttpRequestInterface {
 	function _wp_http_get_object();
 	function wp_safe_remote_request( $url, $args = array() );
@@ -28,3 +30,4 @@ interface AppHttpRequestInterface {
 	function _get_component_from_parsed_url_array( $url_parts, $component = -1 );
 	function _wp_translate_php_url_constant_to_key( $constant );
 }
+```
