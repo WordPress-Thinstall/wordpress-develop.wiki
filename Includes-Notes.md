@@ -119,7 +119,7 @@
             * [ ] `WPINC`/nav-menu.php
             * [ ] `WPINC`/nav-menu-template.php
             * [ ] `WPINC`/admin-bar.php
-            * [ ] `WPINC`/rest-api.php
+            * [x] `WPINC`/rest-api.php
             * [ ] `WPINC`/rest-api/class-wp-rest-server.php
             * [ ] `WPINC`/rest-api/class-wp-rest-response.php
             * [ ] `WPINC`/rest-api/class-wp-rest-request.php
