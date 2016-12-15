@@ -96,8 +96,8 @@
             * [x] `WPINC`/class-wp-term-query.php
             * [x] `WPINC`/class-wp-tax-query.php
             * [x] `WPINC`/update.php
-            * [ ] `WPINC`/canonical.php
-            * [ ] `WPINC`/shortcodes.php
+            * [x] `WPINC`/canonical.php
+            * [x] `WPINC`/shortcodes.php
             * [ ] `WPINC`/embed.php
             * [ ] `WPINC`/class-wp-embed.php
             * [ ] `WPINC`/class-oembed.php
