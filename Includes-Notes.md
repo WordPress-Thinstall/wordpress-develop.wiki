@@ -77,9 +77,9 @@
             * [x] `WPINC`/comment-template.php
             * [x] `WPINC`/rewrite.php
             * [x] `WPINC`/class-wp-rewrite.php
-            * [ ] `WPINC`/feed.php
-            * [ ] `WPINC`/bookmark.php
-            * [ ] `WPINC`/bookmark-template.php
+            * [x] `WPINC`/feed.php
+            * [x] `WPINC`/bookmark.php
+            * [x] `WPINC`/bookmark-template.php
             * [ ] `WPINC`/kses.php
             * [ ] `WPINC`/cron.php
             * [ ] `WPINC`/deprecated.php
