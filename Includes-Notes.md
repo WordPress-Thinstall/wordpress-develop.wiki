@@ -82,7 +82,7 @@
             * [x] `WPINC`/bookmark-template.php
             * [ ] ~~`WPINC`/kses.php~~ External library
             * [x] `WPINC`/cron.php
-            * [] ~~`WPINC`/deprecated.php~~ (decided I cannot be bothered with this it's deprecated, stop using it!)
+            * [ ] ~~`WPINC`/deprecated.php~~ (decided I cannot be bothered with this it's deprecated, stop using it!)
             * [x] `WPINC`/script-loader.php
                 * [ ] `WPINC`/class-wp-dependency.php
                 * [ ] `WPINC`/class.wp-dependencies.php
