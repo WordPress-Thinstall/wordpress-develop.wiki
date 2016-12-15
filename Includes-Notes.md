@@ -80,7 +80,7 @@
             * [x] `WPINC`/feed.php
             * [x] `WPINC`/bookmark.php
             * [x] `WPINC`/bookmark-template.php
-            * [ ] `WPINC`/kses.php
+            * [ ] ~~`WPINC`/kses.php~~ External library
             * [ ] `WPINC`/cron.php
             * [ ] `WPINC`/deprecated.php
             * [ ] `WPINC`/script-loader.php
