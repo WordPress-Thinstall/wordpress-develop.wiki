@@ -57,7 +57,7 @@
             * [x] `WPINC`/general-template.php
             * [x] `WPINC`/link-template.php
             * [x] `WPINC`/author-template.php
-            * [ ] `WPINC`/post.php
+            * [x] `WPINC`/post.php
             * [x] `WPINC`/class-walker-page.php
             * [x] `WPINC`/class-walker-page-dropdown.php
             * [x] `WPINC`/class-wp-post-type.php
@@ -66,10 +66,10 @@
             * [x] `WPINC`/revision.php
             * [x] `WPINC`/post-formats.php
             * [x] `WPINC`/post-thumbnail-template.php
-            * [ ] `WPINC`/category.php
+            * [x] `WPINC`/category.php
             * [x] `WPINC`/class-walker-category.php
             * [x] `WPINC`/class-walker-category-dropdown.php
-            * [ ] `WPINC`/category-template.php
+            * [x] `WPINC`/category-template.php
             * [ ] `WPINC`/comment.php
             * [ ] `WPINC`/class-wp-comment.php
             * [ ] `WPINC`/class-wp-comment-query.php
