@@ -84,6 +84,12 @@
             * [x] `WPINC`/cron.php
             * [ ] `WPINC`/deprecated.php
             * [ ] `WPINC`/script-loader.php
+                * [ ] `WPINC`/class-wp-dependency.php
+                * [ ] `WPINC`/class.wp-dependencies.php
+                * [ ] `WPINC`/class.wp-scripts.php
+                * [ ] `WPINC`/functions.wp-scripts.php
+                * [ ] `WPINC`/class.wp-styles.php
+                * [ ] `WPINC`/functions.wp-styles.php
             * [ ] `WPINC`/taxonomy.php
             * [ ] `WPINC`/class-wp-taxonomy.php
             * [ ] `WPINC`/class-wp-term.php
