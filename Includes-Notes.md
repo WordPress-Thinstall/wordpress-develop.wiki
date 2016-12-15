@@ -61,7 +61,7 @@
             * [x] `WPINC`/class-walker-page.php
             * [x] `WPINC`/class-walker-page-dropdown.php
             * [x] `WPINC`/class-wp-post-type.php
-            * [ ] `WPINC`/class-wp-post.php
+            * [x] `WPINC`/class-wp-post.php
             * [ ] `WPINC`/post-template.php
             * [ ] `WPINC`/revision.php
             * [ ] `WPINC`/post-formats.php
