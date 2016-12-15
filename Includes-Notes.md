@@ -63,7 +63,7 @@
             * [x] `WPINC`/class-wp-post-type.php
             * [x] `WPINC`/class-wp-post.php
             * [ ] `WPINC`/post-template.php
-            * [ ] `WPINC`/revision.php
+            * [x] `WPINC`/revision.php
             * [ ] `WPINC`/post-formats.php
             * [ ] `WPINC`/post-thumbnail-template.php
             * [ ] `WPINC`/category.php
