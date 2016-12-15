@@ -90,11 +90,11 @@
                 * [ ] `WPINC`/functions.wp-scripts.php
                 * [ ] `WPINC`/class.wp-styles.php
                 * [ ] `WPINC`/functions.wp-styles.php
-            * [ ] `WPINC`/taxonomy.php
-            * [ ] `WPINC`/class-wp-taxonomy.php
-            * [ ] `WPINC`/class-wp-term.php
-            * [ ] `WPINC`/class-wp-term-query.php
-            * [ ] `WPINC`/class-wp-tax-query.php
+            * [x] `WPINC`/taxonomy.php
+            * [x] `WPINC`/class-wp-taxonomy.php
+            * [x] `WPINC`/class-wp-term.php
+            * [x] `WPINC`/class-wp-term-query.php
+            * [x] `WPINC`/class-wp-tax-query.php
             * [x] `WPINC`/update.php
             * [ ] `WPINC`/canonical.php
             * [ ] `WPINC`/shortcodes.php
