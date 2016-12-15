@@ -48,9 +48,9 @@
             * [x] `WPINC`/class-wp-theme.php
             * [x] `WPINC`/template.php
             * [x] `WPINC`/user.php
-            * [ ] `WPINC`/class-wp-user-query.php
-            * [ ] `WPINC`/class-wp-session-tokens.php
-            * [ ] `WPINC`/class-wp-user-meta-session-tokens.php
+            * [x] `WPINC`/class-wp-user-query.php
+            * [x] `WPINC`/class-wp-session-tokens.php
+            * [x] `WPINC`/class-wp-user-meta-session-tokens.php
             * [ ] `WPINC`/meta.php
             * [ ] `WPINC`/class-wp-meta-query.php
             * [x] `WPINC`/class-wp-metadata-lazyloader.php
