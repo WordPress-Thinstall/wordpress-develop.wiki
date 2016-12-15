@@ -65,7 +65,7 @@
             * [ ] `WPINC`/post-template.php
             * [x] `WPINC`/revision.php
             * [x] `WPINC`/post-formats.php
-            * [ ] `WPINC`/post-thumbnail-template.php
+            * [x] `WPINC`/post-thumbnail-template.php
             * [ ] `WPINC`/category.php
             * [ ] `WPINC`/class-walker-category.php
             * [ ] `WPINC`/class-walker-category-dropdown.php
