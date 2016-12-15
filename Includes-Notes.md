@@ -54,7 +54,7 @@
             * [x] `WPINC`/meta.php
             * [x] `WPINC`/class-wp-meta-query.php
             * [x] `WPINC`/class-wp-metadata-lazyloader.php
-            * [ ] `WPINC`/general-template.php
+            * [x] `WPINC`/general-template.php
             * [ ] `WPINC`/link-template.php
             * [x] `WPINC`/author-template.php
             * [ ] `WPINC`/post.php
