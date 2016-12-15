@@ -83,7 +83,7 @@
             * [ ] ~~`WPINC`/kses.php~~ External library
             * [x] `WPINC`/cron.php
             * [ ] `WPINC`/deprecated.php
-            * [ ] `WPINC`/script-loader.php
+            * [x] `WPINC`/script-loader.php
                 * [ ] `WPINC`/class-wp-dependency.php
                 * [ ] `WPINC`/class.wp-dependencies.php
                 * [ ] `WPINC`/class.wp-scripts.php
