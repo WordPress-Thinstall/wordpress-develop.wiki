@@ -82,7 +82,7 @@
             * [x] `WPINC`/bookmark-template.php
             * [ ] ~~`WPINC`/kses.php~~ External library
             * [x] `WPINC`/cron.php
-            * [ ] ~~`WPINC`/deprecated.php~~ (decided I cannot be bothered with this it's deprecated, stop using it!)
+            * [x] `WPINC`/deprecated.php
             * [x] `WPINC`/script-loader.php
                 * [ ] `WPINC`/class-wp-dependency.php
                 * [ ] `WPINC`/class.wp-dependencies.php
@@ -105,7 +105,7 @@
             * [x] `WPINC`/media.php
             * [x] `WPINC`/http.php
             * [x] `WPINC`/class-http.php
-                * [x] `WPINC`/class-requests.php
+                * [x] ~~`WPINC`/class-requests.php~~ External Library
             * [ ] `WPINC`/class-wp-http-streams.php
             * [ ] `WPINC`/class-wp-http-curl.php
             * [ ] `WPINC`/class-wp-http-proxy.php
