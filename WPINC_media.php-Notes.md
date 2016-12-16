@@ -1,6 +1,5 @@
-
 ```php
-public interface MediaDisplayInterface {
+interface MediaDisplayInterface {
     function wp_get_additional_image_sizes();
     function image_constrain_size_for_editor( $width, $height, $size = 'medium', $context = null );
     function image_hwstring( $width, $height );
