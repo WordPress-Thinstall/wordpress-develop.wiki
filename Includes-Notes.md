@@ -106,10 +106,10 @@
             * [x] `WPINC`/http.php
             * [x] `WPINC`/class-http.php
                 * [x] ~~`WPINC`/class-requests.php~~ External Library
-            * [ ] `WPINC`/class-wp-http-streams.php
-            * [ ] `WPINC`/class-wp-http-curl.php
-            * [ ] `WPINC`/class-wp-http-proxy.php
-            * [ ] `WPINC`/class-wp-http-cookie.php
+            * [x] `WPINC`/class-wp-http-streams.php
+            * [x] `WPINC`/class-wp-http-curl.php
+            * [x] `WPINC`/class-wp-http-proxy.php
+            * [x] `WPINC`/class-wp-http-cookie.php
             * [ ] `WPINC`/class-wp-http-encoding.php
             * [ ] `WPINC`/class-wp-http-response.php
             * [ ] `WPINC`/class-wp-http-requests-response.php
