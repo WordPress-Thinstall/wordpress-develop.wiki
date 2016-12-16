@@ -1,6 +1,5 @@
-
 ```php
-interface DeprecatedWPApi {
+interface DeprecatedWpApi {
     function get_postdata($postid);
     function start_wp();
     function the_category_ID($echo = true);
@@ -143,16 +142,13 @@ interface DeprecatedWPApi {
     function _search_terms_tidy( $t );
     function rich_edit_exists();
     function default_topic_count_text( $count );
-    function for many, many years. Use wpdb::prepare();
     function format_to_post( $content );
     function like_escape($text);
     function url_is_accessable_via_ssl( $url );
     function preview_theme();
     function _preview_theme_template_filter();
     function _preview_theme_stylesheet_filter();
-    function for ob_start();
     function preview_theme_ob_filter( $content );
-    function for preg_replace_callback();
     function preview_theme_ob_filter_callback( $matches );
     function wp_richedit_pre($text);
     function wp_htmledit_pre($output);
