@@ -104,7 +104,8 @@
             * [x] `WPINC`/class-wp-oembed-controller.php
             * [x] `WPINC`/media.php
             * [x] `WPINC`/http.php
-            * [ ] `WPINC`/class-http.php
+            * [x] `WPINC`/class-http.php
+                * [x] `WPINC`/class-requests.php
             * [ ] `WPINC`/class-wp-http-streams.php
             * [ ] `WPINC`/class-wp-http-curl.php
             * [ ] `WPINC`/class-wp-http-proxy.php
