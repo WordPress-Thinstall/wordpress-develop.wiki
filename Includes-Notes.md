@@ -110,10 +110,10 @@
             * [x] `WPINC`/class-wp-http-curl.php
             * [x] `WPINC`/class-wp-http-proxy.php
             * [x] `WPINC`/class-wp-http-cookie.php
-            * [ ] `WPINC`/class-wp-http-encoding.php
-            * [ ] `WPINC`/class-wp-http-response.php
-            * [ ] `WPINC`/class-wp-http-requests-response.php
-            * [ ] `WPINC`/class-wp-http-requests-hooks.php
+            * [x] `WPINC`/class-wp-http-encoding.php
+            * [x] `WPINC`/class-wp-http-response.php
+            * [x] `WPINC`/class-wp-http-requests-response.php
+            * [x] `WPINC`/class-wp-http-requests-hooks.php
             * [ ] `WPINC`/widgets.php
             * [ ] `WPINC`/class-wp-widget.php
             * [ ] `WPINC`/class-wp-widget-factory.php
