@@ -1,5 +1,5 @@
 ```php
-interface HttpResponseInterface {
+interface NaiveHttpResponseInterface {
     public function __construct( $data = null, $status = 200, $headers = array() );
     public function get_headers();
     public function set_headers( $headers );
