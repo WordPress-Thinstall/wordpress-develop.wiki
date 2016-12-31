@@ -1,9 +1,12 @@
-* [x] wp-admin/includes/upgrade.php
-    * [ ] ?`WP_CONTENT_DIR`/install.php
-    * [x] [wp-admin/includes/admin.php][1]
-    * [ ] wp-admin/includes/schema.php
+### Includes
 
-[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-admin.php-Includes-Notes
+* [x] wp-admin/includes/upgrade.php
+    * [ ] ?~~`WP_CONTENT_DIR`/install.php~~ (never seen)
+    * [x] [wp-admin/includes/admin.php][1]
+    * [x] [wp-admin/includes/schema.php][2]
+
+
+### Interfaces
 
 ```php
 interface WordPressUpgradeFacadeInterface {
@@ -68,3 +71,6 @@ interface WordPressUpgradeFacadeInterface {
     function wp_should_upgrade_global_tables();
 }
 ```
+
+[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-admin.php-Includes-Notes
+[2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-schema.php-Notes
