@@ -34,15 +34,15 @@
             * [x] [`WPINC`/class-wp-locale-switcher.php][wpinc-class-wp-localeswitcher]
             * [x] [`WPINC`/class-wp-walker.php][wpinc-class-wp-walker]
             * [x] [`WPINC`/class-wp-ajax-response.php][wpinc-class-wp-ajaxresponse]
-            * [x] [`WPINC`/formatting.php][wpincformatting]
-            * [x] [`WPINC`/capabilities.php][wpinccapabilities]
-            * [x] [`WPINC`/class-wp-roles.php][wpincclasswproles]
-            * [x] [`WPINC`/class-wp-role.php][wpincclasswprole]
-            * [x] [`WPINC`/class-wp-user.php][wpincclasswpuser]
-            * [x] [`WPINC`/class-wp-query.php][wpincclasswpquery]
-            * [x] [`WPINC`/query.php][wpincquery]
-            * [x] [`WPINC`/date.php][wpincdate]
-            * [x] [`WPINC`/theme.php][wpinctheme]
+            * [x] [`WPINC`/formatting.php][wpinc-formatting]
+            * [x] [`WPINC`/capabilities.php][wpinc-capabilities]
+            * [x] [`WPINC`/class-wp-roles.php][wpinc-class-wp-roles]
+            * [x] [`WPINC`/class-wp-role.php][wpinc-class-wp-role]
+            * [x] [`WPINC`/class-wp-user.php][wpinc-class-wp-user]
+            * [x] [`WPINC`/class-wp-query.php][wpinc-class-wp-query]
+            * [x] [`WPINC`/query.php][wp-inc-query]
+            * [x] [`WPINC`/date.php][wp-inc-date]
+            * [x] [`WPINC`/theme.php][wp-inc-theme]
             * [x] [`WPINC`/class-wp-theme.php][wpincclasswptheme]
             * [x] [`WPINC`/template.php][wpinctemplate]
             * [x] [`WPINC`/user.php][wpincuser]
@@ -171,15 +171,15 @@
 [wpinc-class-wp-localeswitcher]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-locale-switcher.php-Notes
 [wpinc-class-wp-walker]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-walker.php-Notes
 [wpinc-class-wp-ajaxresponse]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-ajax-response.php-Notes
-[wpincformatting]: #notimplemented
-[wpinccapabilities]: #notimplemented
-[wpincclasswproles]: #notimplemented
-[wpincclasswprole]: #notimplemented
-[wpincclasswpuser]: #notimplemented
-[wpincclasswpquery]: #notimplemented
-[wpincquery]: #notimplemented
-[wpincdate]: #notimplemented
-[wpinctheme]: #notimplemented
+[wpinc-formatting]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_formatting.php-Notes
+[wpinc-capabilities]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_capabilities.php-Notes
+[wpinc-class-wp-roles]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-roles.php-Notes
+[wpinc-class-wp-role]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-role.php-Notes
+[wpinc-class-wp-user]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-user.php-Notes
+[wpinc-class-wp-query]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-query.php-Notes
+[wpinc-query]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_query.php-Notes
+[wpinc-date]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_date.php-Notes
+[wpinc-theme]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_theme.php-Notes
 [wpincclasswptheme]: #notimplemented
 [wpinctemplate]: #notimplemented
 [wpincuser]: #notimplemented
