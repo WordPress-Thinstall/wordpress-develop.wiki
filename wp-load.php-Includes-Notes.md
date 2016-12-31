@@ -142,7 +142,7 @@
             * [ ] ?~~`WPINC`/ms-default-filters.php~~
             * [ ] ?~~`WPINC`/ms-deprecated.php~~
             * [ ] ?~~wp-content/mu-plugins/*~~
-            * [ ] `WPINC`/vars.php
+            * [x] `WPINC`/vars.php *(Mostly `wp_is_mobile()` setup and declaration)*
             * [ ] ?~~wp-content/plugins/*|loaded_plugins~~
             * [ ] `WPINC`/pluggable.php
             * [ ] `WPINC`/pluggable-deprecated.php
