@@ -2,7 +2,6 @@
    * [x] wp-admin/admin.php
        * [x] [wp-load.php][1]
        * [x] [?`WPINC`/http.php][3]
-       * [ ] ?wp-admin/upgrade.php
        * [ ] wp-admin/includes/admin.php
        * [ ] ?wp-admin/network/menu.php
        * [ ] ?wp-admin/user/menu.php
