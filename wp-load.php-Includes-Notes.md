@@ -101,7 +101,7 @@
             * [x] `WPINC`/class-oembed.php
             * [x] `WPINC`/class-wp-oembed-controller.php
             * [x] `WPINC`/media.php
-            * [x] `WPINC`/http.php
+            * [x] [`WPINC`/http.php][1]
             * [x] `WPINC`/class-http.php
                 * [x] ~~`WPINC`/class-requests.php~~ External Library
             * [x] `WPINC`/class-wp-http-streams.php
@@ -151,3 +151,4 @@
             * [ ] ?`TEMPLATEPATH`/functions.php
             * [ ] ?ms_site_check()
      
+[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
