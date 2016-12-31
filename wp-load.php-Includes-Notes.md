@@ -22,12 +22,12 @@
             * [x] `WPINC`/default-filters.php
             * [x] ?`WPINC`/class-wp-site-query.php
             * [x] ?`WPINC`/class-wp-network-query.php
-            * [x] ?`WPINC`/ms-blogs.php
-            * [ ] ?`WPINC`/ms-settings.php
-                * [ ] `WPINC`/class-wp-network.php
-                * [ ] `WPINC`/class-wp-site.php
-                * [ ] `WPINC`/ms-load.php
-                * [ ] `WPINC`/ms-default-constants.php
+            * [x] ?~~`WPINC`/ms-blogs.php~~
+            * [ ] ?~~`WPINC`/ms-settings.php~~
+                * [ ] ~~`WPINC`/class-wp-network.php~~
+                * [ ] ~~`WPINC`/class-wp-site.php~~
+                * [ ] ~~`WPINC`/ms-load.php~~
+                * [ ] ~~`WPINC`/ms-default-constants.php~~
                 * [ ] ~~?`WP_CONTENT_DIR`/sunrise.php~~
             * [x] `WPINC`/l10n.php
             * [x] `WPINC`/class-wp-locale.php
@@ -138,17 +138,17 @@
             * [ ] `WPINC`/rest-api/fields/class-wp-rest-post-meta-fields.php
             * [ ] `WPINC`/rest-api/fields/class-wp-rest-term-meta-fields.php
             * [ ] `WPINC`/rest-api/fields/class-wp-rest-user-meta-fiels.php
-            * [ ] ?`WPINC`/ms-functions.php
-            * [ ] ?`WPINC`/ms-default-filters.php
-            * [ ] ?`WPINC`/ms-deprecated.php
-            * [ ] ?wp-content/mu-plugins/*
+            * [ ] ?~~`WPINC`/ms-functions.php~~
+            * [ ] ?~~`WPINC`/ms-default-filters.php~~
+            * [ ] ?~~`WPINC`/ms-deprecated.php~~
+            * [ ] ?~~wp-content/mu-plugins/*~~
             * [ ] `WPINC`/vars.php
-            * [ ] ?wp-content/plugins/*|loaded_plugins
+            * [ ] ?~~wp-content/plugins/*|loaded_plugins~~
             * [ ] `WPINC`/pluggable.php
             * [ ] `WPINC`/pluggable-deprecated.php
-            * [ ] `WP_LANG_DIR`/$locale.php
-            * [ ] ?`STYLESHEETPATH`/functions.php
-            * [ ] ?`TEMPLATEPATH`/functions.php
-            * [ ] ?ms_site_check()
+            * [ ] ~~`WP_LANG_DIR`/$locale.php~~
+            * [ ] ?~~`STYLESHEETPATH`/functions.php~~
+            * [ ] ?~~`TEMPLATEPATH`/functions.php~~
+            * [ ] ?~~ms_site_check()~~
      
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
