@@ -1,6 +1,6 @@
  * [x] index.php
    * [x] wp-blog-header.php
-     * [ ] [wp-load.php][1]
+     * [x] [wp-load.php][1]
      * [ ] WPINC/template-loader.php
         * [ ] ?wp-trackback.php
         * [ ] ?wp-content/themes/$activetheme/$template
