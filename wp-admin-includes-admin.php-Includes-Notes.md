@@ -1,4 +1,4 @@
-* [x] [wp-admin/includes/admin.php][6]
+* [x] wp-admin/includes/admin.php
    * [ ] wp-admin/includes/admin-filters.php
    * [ ] wp-admin/includes/bookmark.php
    * [ ] wp-admin/includes/comment.php
