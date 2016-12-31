@@ -1,9 +1,9 @@
    * [x] wp-load.php
        * [x] wp-config.php (if this doesn't exist continue without) 
          * [x] wp-settings.php
-            * [x] `WPINC`/load.php
-            * [x] `WPINC`/default-constants.php
-            * [x] `WPINC`/plugin.php
+            * [x] [`WPINC`/load.php][wpincload]
+            * [x] [`WPINC`/default-constants.php][defaultconstants]
+            * [x] [`WPINC`/plugin.php][wpincplugin]
                 * [x] `__DIR__`/class-wp-hook.php (WPINC/plugin.php)
             * [x] ~~`WPINC`/version.php~~
             * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
@@ -152,6 +152,9 @@
             * [ ] ?~~ms_site_check()~~
      
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
+[wpincload]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_load.php-Notes
+[defaultconstants]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_default-constants.php-Notes
+[wpincplugin]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_plugin.php-Notes
 [wpincfunctions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
 [pluggable]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable.php-Notes
 [pluggabledep]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable-deprecated.php-Notes
