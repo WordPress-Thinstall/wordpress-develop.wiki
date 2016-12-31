@@ -14,3 +14,6 @@ All notes will be on Core 4.7 `efa83f4`, I've no plans to change that.
 
 **Interfaces** (`interface [a-zA-Z0-9_]+.* {`)  
 5
+
+**Includes & Requires** (`(include|require)(_once)?\s?[(]`)
+???
