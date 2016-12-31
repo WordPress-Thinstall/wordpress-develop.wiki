@@ -2,7 +2,7 @@
    * [x] wp-admin/includes/admin-filters.php
    * [x] [wp-admin/includes/bookmark.php][1]
    * [x] [wp-admin/includes/comment.php][2]
-   * [ ] wp-admin/includes/file.php
+   * [x] [wp-admin/includes/file.php][3]
    * [ ] wp-admin/includes/image.php
    * [ ] wp-admin/includes/media.php
    * [ ] wp-admin/includes/import.php
@@ -28,3 +28,4 @@
 
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-bookmark.php-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-comment.php-Notes
+[3]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-file.php-Notes
