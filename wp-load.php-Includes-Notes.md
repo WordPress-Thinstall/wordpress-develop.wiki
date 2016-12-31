@@ -1,17 +1,17 @@
    * [x] wp-load.php
        * [x] wp-config.php (if this doesn't exist continue without) 
          * [x] wp-settings.php
-            * [x] [`WPINC`/load.php][wpincload]
-            * [x] [`WPINC`/default-constants.php][wpincdefaultconstants]
-            * [x] [`WPINC`/plugin.php][wpincplugin]
+            * [x] [`WPINC`/load.php][wpinc-load]
+            * [x] [`WPINC`/default-constants.php][wpinc-defaultconstants]
+            * [x] [`WPINC`/plugin.php][wpinc-plugin]
                 * [x] [`__DIR__`/class-wp-hook.php][wpinc-class-wp-hook] (`WPINC`/plugin.php)
             * [x] ~~`WPINC`/version.php~~
             * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
             * [x] ~~`WPINC`/compat.php~~
             * [x] [`WPINC`/class-wp-list-util.php][wpinc-class-wp-list-util]
             * [x] [`WPINC`/functions.php][wpinc-functions]
-                * [x] [`WPINC`/option.php][wpincoption]
-            * [x] [`WPINC`/class-wp-matchesmapregex.php][wpincclasswpmatchesmapregex]
+                * [x] [`WPINC`/option.php][wpinc-option]
+            * [x] [`WPINC`/class-wp-matchesmapregex.php][wpinc-class-wp-matchesmapregex]
             * [x] [`WPINC`/class-wp.php][wpincclasswp]
             * [x] [`WPINC`/class-wp-error.php][wpincclasswperror]
             * [x] [`WPINC`/pomo/mo.php][wpincpomomo]
@@ -151,14 +151,14 @@
             * [ ] ?~~`TEMPLATEPATH`/functions.php~~
             * [ ] ?~~ms_site_check()~~
      
-[wpincload]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_load.php-Notes
-[wpincdefaultconstants]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_default-constants.php-Notes
-[wpincplugin]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_plugin.php-Notes
+[wpinc-load]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_load.php-Notes
+[wpinc-defaultconstants]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_default-constants.php-Notes
+[wpinc-plugin]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_plugin.php-Notes
 [wpinc-class-wp-hook]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-hook.php-Notes
 [wpinc-class-wp-list-util]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-list-util.php-Notes
 [wpinc-functions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
-[wpincoption]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_option.php-Notes
-[wpincclasswpmatchesmapregex]: #notimplemented
+[wpinc-option]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_option.php-Notes
+[wpinc-class-wp-matchesmapregex]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-matchesmapregex.php-Notes
 [wpincclasswp]: #notimplemented
 [wpincclasswperror]: #notimplemented
 [wpincpomomo]: #notimplemented
