@@ -19,9 +19,9 @@
    * [x] [wp-admin/includes/list-table.php][17]
    * [x] [wp-admin/includes/theme.php][18]
    * [x] [wp-admin/includes/user.php][19]
-   * [ ] [wp-admin/includes/class-wp-site-icon.php][20]
-   * [ ] [wp-admin/includes/update.php][21]
-   * [ ] [wp-admin/includes/deprecated.php][22]
+   * [x] [wp-admin/includes/class-wp-site-icon.php][20]
+   * [x] [wp-admin/includes/update.php][21]
+   * [x] [wp-admin/includes/deprecated.php][22]
    * [ ] ?~~wp-admin/includes/ms-admin-filters.php~~
    * [ ] ?~~wp-admin/includes/ms.php~~
    * [ ] ?~~wp-admin/includes/ms-deprecated.php~~
