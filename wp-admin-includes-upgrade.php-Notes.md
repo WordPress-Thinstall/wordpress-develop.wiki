@@ -1,3 +1,10 @@
+* [x] wp-admin/includes/upgrade.php
+    * [ ] ?`WP_CONTENT_DIR`/install.php
+    * [x] [wp-admin/includes/admin.php][1]
+    * [ ] wp-admin/includes/schema.php
+
+[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-admin.php-Includes-Notes
+
 ```php
 interface WordPressUpgradeFacadeInterface {
     function wp_install( $blog_title, $user_name, $user_email, $public, $deprecated = '', $user_password = '', $language = '' );
