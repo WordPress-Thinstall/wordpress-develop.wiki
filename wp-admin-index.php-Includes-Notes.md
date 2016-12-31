@@ -1,15 +1,15 @@
  * [x] wp-admin/index.php
    * [x] wp-admin/admin.php
        * [x] [wp-load.php][1]
-       * [x] [?WPINC/http.php][3]
+       * [x] [?`WPINC`/http.php][3]
        * [ ] ?wp-admin/upgrade.php
        * [ ] wp-admin/includes/admin.php
        * [ ] ?wp-admin/network/menu.php
        * [ ] ?wp-admin/user/menu.php
        * [ ] ?wp-admin/menu.php
        * [ ] ?wp-admin/admin-header.php
-       * [ ] ?WPMU_PLUGIN_DIR/$plugin_page
-       * [ ] ?WP_PLUGIN_DIR/$plugin_page
+       * [ ] ?`WPMU_PLUGIN_DIR`/$plugin_page
+       * [ ] ?`WP_PLUGIN_DIR`/$plugin_page
        * [ ] ?wp-admin/admin-footer.php
        * [ ] ?wp-admin/includes/upgrade.php
    * [x] [wp-admin/includes/dashboard.php][2]
