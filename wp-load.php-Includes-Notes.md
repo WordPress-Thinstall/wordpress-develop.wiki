@@ -12,12 +12,12 @@
             * [x] [`WPINC`/functions.php][wpinc-functions]
                 * [x] [`WPINC`/option.php][wpinc-option]
             * [x] [`WPINC`/class-wp-matchesmapregex.php][wpinc-class-wp-matchesmapregex]
-            * [x] [`WPINC`/class-wp.php][wpincclasswp]
-            * [x] [`WPINC`/class-wp-error.php][wpincclasswperror]
-            * [x] [`WPINC`/pomo/mo.php][wpincpomomo]
-                * [x] [`WPINC`/pomo/translations.php][wpincpomotranslations]
-                * [x] [`WPINC`/pomo/streams.php][wpincpomostreams]
-                * [x] [`WPINC`/pomo/entry.php][wpincpomoentry]
+            * [x] [`WPINC`/class-wp.php][wpinc-class-wp]
+            * [x] [`WPINC`/class-wp-error.php][wpinc-class-wp-error]
+            * [x] [`WPINC`/pomo/mo.php][wpinc-pomo-mo]
+                * [x] [`WPINC`/pomo/translations.php][wpinc-pomo-translations]
+                * [x] [`WPINC`/pomo/streams.php][wpinc-pomo-streams]
+                * [x] [`WPINC`/pomo/entry.php][wpinc-pomo-entry]
             * [x] ~~`WPINC`/class-phpass.php~~
             * [x] [`WPINC`/default-filters.php][wpincdefaultfilters]
             * [x] ?~~`WPINC`/class-wp-site-query.php~~
@@ -29,11 +29,11 @@
                 * [ ] ~~`WPINC`/ms-load.php~~
                 * [ ] ~~`WPINC`/ms-default-constants.php~~
                 * [ ] ~~?`WP_CONTENT_DIR`/sunrise.php~~
-            * [x] [`WPINC`/l10n.php][wpincl10n]
-            * [x] [`WPINC`/class-wp-locale.php][wpincclasswplocale]
-            * [x] [`WPINC`/class-wp-locale-switcher.php][wpincclasswplocaleswitcher]
-            * [x] [`WPINC`/class-wp-walker.php][wpincclasswpwalker]
-            * [x] [`WPINC`/class-wp-ajax-response.php][wpincclasswpajaxresponse]
+            * [x] [`WPINC`/l10n.php][wpinc-l10n]
+            * [x] [`WPINC`/class-wp-locale.php][wpinc-class-wp-locale]
+            * [x] [`WPINC`/class-wp-locale-switcher.php][wpinc-class-wp-localeswitcher]
+            * [x] [`WPINC`/class-wp-walker.php][wpinc-class-wp-walker]
+            * [x] [`WPINC`/class-wp-ajax-response.php][wpinc-class-wp-ajaxresponse]
             * [x] [`WPINC`/formatting.php][wpincformatting]
             * [x] [`WPINC`/capabilities.php][wpinccapabilities]
             * [x] [`WPINC`/class-wp-roles.php][wpincclasswproles]
@@ -159,18 +159,18 @@
 [wpinc-functions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
 [wpinc-option]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_option.php-Notes
 [wpinc-class-wp-matchesmapregex]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-matchesmapregex.php-Notes
-[wpincclasswp]: #notimplemented
-[wpincclasswperror]: #notimplemented
-[wpincpomomo]: #notimplemented
-[wpincpomotranslations]: #notimplemented
-[wpincpomostreams]: #notimplemented
-[wpincpomoentry]: #notimplemented
+[wpinc-class-wp]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp.php-Notes
+[wpinc-class-wp-error]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-error.php-Notes
+[wpinc-pomo-mo]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/POMO-Notes
+[wpinc-pomo-translations]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/POMO-Notes
+[wpinc-pomo-streams]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/POMO-Notes
+[wpinc-pomo-entry]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/POMO-Notes
 [wpincdefaultfilters]: #notimplemented
-[wpincl10n]: #notimplemented
-[wpincclasswplocale]: #notimplemented
-[wpincclasswplocaleswitcher]: #notimplemented
-[wpincclasswpwalker]: #notimplemented
-[wpincclasswpajaxresponse]: #notimplemented
+[wpinc-l10n]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_l10n.php-Notes
+[wpinc-class-wp-locale]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-locale.php-Notes
+[wpinc-class-wp-localeswitcher]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-locale-switcher.php-Notes
+[wpinc-class-wp-walker]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-walker.php-Notes
+[wpinc-class-wp-ajaxresponse]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-ajax-response.php-Notes
 [wpincformatting]: #notimplemented
 [wpinccapabilities]: #notimplemented
 [wpincclasswproles]: #notimplemented
