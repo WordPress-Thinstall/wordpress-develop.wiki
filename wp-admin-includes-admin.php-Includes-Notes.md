@@ -1,6 +1,6 @@
 * [x] wp-admin/includes/admin.php
-   * [ ] wp-admin/includes/admin-filters.php
-   * [ ] wp-admin/includes/bookmark.php
+   * [x] wp-admin/includes/admin-filters.php
+   * [x] [wp-admin/includes/bookmark.php][1]
    * [ ] wp-admin/includes/comment.php
    * [ ] wp-admin/includes/file.php
    * [ ] wp-admin/includes/image.php
@@ -25,3 +25,5 @@
    * [ ] ?wp-admin/includes/ms-admin-filters.php
    * [ ] ?wp-admin/includes/ms.php
    * [ ] ?wp-admin/includes/ms-deprecated.php
+
+[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-bookmark.php
