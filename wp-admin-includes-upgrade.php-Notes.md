@@ -1,3 +1,5 @@
+> **Notes:** This file contains both dependency inclusion and interface definition. This should be re-factored so that the file merely includes, and one additional include can then be the interface definition. 
+
 ### Includes
 
 * [x] wp-admin/includes/upgrade.php
