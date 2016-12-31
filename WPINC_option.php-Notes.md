@@ -1,4 +1,45 @@
-This is to document `WPINC/option.php` which is not an interface. I'm just using the concept to flesh out a high-level view of things.
+### Interfaces
+
+```php
+interface OptionsFacadeInterface {
+    function get_option( $option, $default = false );
+    function wp_protect_special_option( $option );
+    function form_option( $option );
+    function wp_load_alloptions();
+    function wp_load_core_site_options( $site_id = null );
+    function update_option( $option, $value, $autoload = null );
+    function add_option( $option, $value = '', $deprecated = '', $autoload = 'yes' );
+    function delete_option( $option );
+    function delete_transient( $transient );
+    function get_transient( $transient );
+    function set_transient( $transient, $value, $expiration = 0 );
+    function wp_user_settings();
+    function get_user_setting( $name, $default = false );
+    function set_user_setting( $name, $value );
+    function delete_user_setting( $names );
+    function get_all_user_settings();
+    function wp_set_all_user_settings( $user_settings );
+    function delete_all_user_settings();
+    function get_site_option( $option, $default = false, $deprecated = true );
+    function add_site_option( $option, $value );
+    function delete_site_option( $option );
+    function update_site_option( $option, $value );
+    function get_network_option( $network_id, $option, $default = false );
+    function add_network_option( $network_id, $option, $value );
+    function delete_network_option( $network_id, $option );
+    function update_network_option( $network_id, $option, $value );
+    function delete_site_transient( $transient );
+    function get_site_transient( $transient );
+    function set_site_transient( $transient, $value, $expiration = 0 );
+    function register_initial_settings();
+    function register_setting( $option_group, $option_name, $args = array() );
+    function unregister_setting( $option_group, $option_name, $deprecated = '' );
+    function get_registered_settings();
+    function filter_default_option( $default, $option, $passed_default );
+}
+```
+
+### What this covers
 
  * Options
  * Transients
@@ -7,44 +48,3 @@ This is to document `WPINC/option.php` which is not an interface. I'm just using
  * Network Options
  * Site Transients
  * Settings
-
-```php
-interface OptionsFacadeInterface {
-    public static function get_option( $option, $default = false );
-    public static function wp_protect_special_option( $option );
-    public static function form_option( $option );
-    public static function wp_load_alloptions();
-    public static function wp_load_core_site_options( $site_id = null );
-    public static function update_option( $option, $value, $autoload = null );
-    public static function add_option( $option, $value = '', $deprecated = '', $autoload = 'yes' );
-    public static function delete_option( $option );
-    public static function delete_transient( $transient );
-    public static function get_transient( $transient );
-    public static function set_transient( $transient, $value, $expiration = 0 );
-    public static function wp_user_settings();
-    public static function get_user_setting( $name, $default = false );
-    public static function set_user_setting( $name, $value );
-    public static function delete_user_setting( $names );
-    public static function get_all_user_settings();
-    public static function wp_set_all_user_settings( $user_settings );
-    public static function delete_all_user_settings();
-    public static function get_site_option( $option, $default = false, $deprecated = true );
-    public static function add_site_option( $option, $value );
-    public static function delete_site_option( $option );
-    public static function update_site_option( $option, $value );
-    public static function get_network_option( $network_id, $option, $default = false );
-    public static function add_network_option( $network_id, $option, $value );
-    public static function delete_network_option( $network_id, $option );
-    public static function update_network_option( $network_id, $option, $value );
-    public static function delete_site_transient( $transient );
-    public static function get_site_transient( $transient );
-    public static function set_site_transient( $transient, $value, $expiration = 0 );
-    public static function register_initial_settings();
-    public static function register_setting( $option_group, $option_name, $args = array() );
-    public static function unregister_setting( $option_group, $option_name, $deprecated = '' );
-    public static function get_registered_settings();
-    public static function filter_default_option( $default, $option, $passed_default );
-}
-```
-
-> **Note** This is actually so many things... :cry: that it's in one file :disappointed: 
