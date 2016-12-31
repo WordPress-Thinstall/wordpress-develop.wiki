@@ -13,8 +13,11 @@
        * [ ] ?wp-admin/admin-footer.php
        * [ ] ?wp-admin/includes/upgrade.php
    * [x] [wp-admin/includes/dashboard.php][2]
-   * [ ] wp-admin/admin-header.php
-   * [ ] wp-admin/admin-footer.php
+   * [x] wp-admin/admin-header.php
+       * [ ] ?wp-admin/admin.php
+       * [ ] wp-admin/menu-header.php
+       * [ ] ?wp-admin/options-head.php
+   * [x] wp-admin/admin-footer.php
 
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/Index.php-Includes-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-dashboard.php-Notes
