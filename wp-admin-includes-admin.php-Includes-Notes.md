@@ -1,5 +1,5 @@
 * [x] wp-admin/includes/admin.php
-   * [x] wp-admin/includes/admin-filters.php
+   * [x] wp-admin/includes/admin-filters.php *(nothing to note, just lots of hooks)*
    * [x] [wp-admin/includes/bookmark.php][1]
    * [x] [wp-admin/includes/comment.php][2]
    * [x] [wp-admin/includes/file.php][3]
