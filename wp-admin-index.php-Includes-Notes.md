@@ -30,11 +30,11 @@
            * [ ] ?wp-admin/includes/ms.php
            * [ ] ?wp-admin/includes/ms-deprecated.php
        * [x] ?wp-admin/network/menu.php
-           * [ ] [wp-admin/includes/menu.php][4]
+           * [x] [wp-admin/includes/menu.php][4]
        * [x] ?wp-admin/user/menu.php
-           * [ ] [wp-admin/includes/menu.php][4]
+           * [x] [wp-admin/includes/menu.php][4]
        * [x] ?wp-admin/menu.php (one function `_add_themes_utility_last()`)
-           * [ ] [wp-admin/includes/menu.php][4]
+           * [x] [wp-admin/includes/menu.php][4]
        * [ ] ?wp-admin/admin-header.php
        * [ ] ?`WPMU_PLUGIN_DIR`/$plugin_page
        * [ ] ?`WP_PLUGIN_DIR`/$plugin_page
@@ -50,4 +50,4 @@
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-load.php-Includes-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-dashboard.php-Notes
 [3]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
-[4]: #notyet
+[4]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-menu.php
