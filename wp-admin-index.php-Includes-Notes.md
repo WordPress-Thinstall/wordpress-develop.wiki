@@ -21,7 +21,7 @@
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-load.php-Includes-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-dashboard.php-Notes
 [3]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
-[4]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-menu.php
+[4]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-menu-Notes.php
 [5]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-admin-header.php-Includes-Notes
 [6]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-admin.php-Includes-Notes
 [7]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-includes-upgrade.php-Notes
