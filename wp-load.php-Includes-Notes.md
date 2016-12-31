@@ -4,12 +4,12 @@
             * [x] [`WPINC`/load.php][wpincload]
             * [x] [`WPINC`/default-constants.php][wpincdefaultconstants]
             * [x] [`WPINC`/plugin.php][wpincplugin]
-                * [x] [`__DIR__`/class-wp-hook.php][wpincclasswphook] (`WPINC`/plugin.php)
+                * [x] [`__DIR__`/class-wp-hook.php][wpinc-class-wp-hook] (`WPINC`/plugin.php)
             * [x] ~~`WPINC`/version.php~~
             * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
             * [x] ~~`WPINC`/compat.php~~
-            * [x] [`WPINC`/class-wp-list-util.php][wpincclasswplistutil]
-            * [x] [`WPINC`/functions.php][wpincfunctions]
+            * [x] [`WPINC`/class-wp-list-util.php][wpinc-class-wp-list-util]
+            * [x] [`WPINC`/functions.php][wpinc-functions]
                 * [x] [`WPINC`/option.php][wpincoption]
             * [x] [`WPINC`/class-wp-matchesmapregex.php][wpincclasswpmatchesmapregex]
             * [x] [`WPINC`/class-wp.php][wpincclasswp]
@@ -154,9 +154,9 @@
 [wpincload]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_load.php-Notes
 [wpincdefaultconstants]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_default-constants.php-Notes
 [wpincplugin]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_plugin.php-Notes
-[wpincclasswphook]: #notimplemented
-[wpincclasswplistutil]: #notimplemented
-[wpincfunctions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
+[wpinc-class-wp-hook]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-hook.php-Notes
+[wpinc-class-wp-list-util]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_class-wp-list-util.php-Notes
+[wpinc-functions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
 [wpincoption]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_option.php-Notes
 [wpincclasswpmatchesmapregex]: #notimplemented
 [wpincclasswp]: #notimplemented
