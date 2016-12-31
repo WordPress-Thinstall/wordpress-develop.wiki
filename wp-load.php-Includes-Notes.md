@@ -10,7 +10,7 @@
             * [x] ~~`WPINC`/compat.php~~
             * [x] `WPINC`/class-wp-list-util.php
             * [x] [`WPINC`/functions.php][wpincfunctions]
-                * [x] `WPINC`/option.php
+                * [x] [`WPINC`/option.php][wpincoption]
             * [x] `WPINC`/class-wp-matchesmapregex.php
             * [x] `WPINC`/class-wp.php
             * [x] `WPINC`/class-wp-error.php
@@ -156,5 +156,6 @@
 [defaultconstants]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_default-constants.php-Notes
 [wpincplugin]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_plugin.php-Notes
 [wpincfunctions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
+[wpincoption]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_option.php-Notes
 [pluggable]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable.php-Notes
 [pluggabledep]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable-deprecated.php-Notes
