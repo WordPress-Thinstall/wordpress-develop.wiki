@@ -1,6 +1,6 @@
  * [x] wp-admin/index.php
    * [x] wp-admin/admin.php
-       * [ ] wp-load.php ___(see [here][1])___
+       * [x] [wp-load.php][1]
        * [ ] ?WPINC/http.php
        * [ ] ?wp-admin/upgrade.php
        * [ ] wp-admin/includes/admin.php
@@ -19,5 +19,5 @@
        * [ ] ?wp-admin/options-head.php
    * [x] wp-admin/admin-footer.php
 
-[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/Index.php-Includes-Notes
+[1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-load.php-Includes-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-dashboard.php-Notes
