@@ -3,7 +3,7 @@
    * [x] [wp-admin/includes/bookmark.php][1]
    * [x] [wp-admin/includes/comment.php][2]
    * [x] [wp-admin/includes/file.php][3]
-   * [ ] [wp-admin/includes/image.php[4]
+   * [x] [wp-admin/includes/image.php][4]
    * [ ] [wp-admin/includes/media.php][5]
    * [ ] [wp-admin/includes/import.php][6]
    * [ ] [wp-admin/includes/misc.php][7]
