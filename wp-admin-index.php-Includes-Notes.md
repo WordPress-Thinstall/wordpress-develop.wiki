@@ -1,7 +1,7 @@
  * [x] wp-admin/index.php
    * [x] wp-admin/admin.php
        * [x] [wp-load.php][1]
-       * [ ] ?WPINC/http.php
+       * [x] [?WPINC/http.php][3]
        * [ ] ?wp-admin/upgrade.php
        * [ ] wp-admin/includes/admin.php
        * [ ] ?wp-admin/network/menu.php
@@ -21,3 +21,4 @@
 
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-load.php-Includes-Notes
 [2]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/wp-admin-dashboard.php-Notes
+[3]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
