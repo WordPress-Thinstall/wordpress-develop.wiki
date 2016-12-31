@@ -9,7 +9,7 @@
             * [ ] ~~?`WP_CONTENT_DIR`/advanced-cache.php~~
             * [x] ~~`WPINC`/compat.php~~
             * [x] `WPINC`/class-wp-list-util.php
-            * [x] `WPINC`/functions.php (defered for now to avoid :cry:)
+            * [x] [`WPINC`/functions.php][wpincfunctions]
                 * [x] `WPINC`/option.php
             * [x] `WPINC`/class-wp-matchesmapregex.php
             * [x] `WPINC`/class-wp.php
@@ -152,5 +152,6 @@
             * [ ] ?~~ms_site_check()~~
      
 [1]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_http.php-Notes
+[wpincfunctions]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_functions.php-Notes
 [pluggable]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable.php-Notes
 [pluggabledep]: https://github.com/WordPress-Thinstall/wordpress-develop/wiki/WPINC_pluggable-deprecated.php-Notes
